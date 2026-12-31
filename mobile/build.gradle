@@ -85,7 +85,6 @@ dependencies {
     implementation 'de.hdodenhof:circleimageview:2.0.0'
     implementation 'com.github.nirhart:parallaxscroll:dd53d1f9d1'
     implementation 'com.larswerkman:HoloColorPicker:1.5'
-    implementation 'com.github.guardian:Option:-SNAPSHOT' 
     implementation 'net.rdrei.android.dirchooser:library:3.0@aar'
 
     implementation 'com.sothree.slidinguppanel:library:3.2.0'

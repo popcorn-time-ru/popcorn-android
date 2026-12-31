@@ -57,6 +57,7 @@ public class StorageUtils extends Compatibility {
 
         File[] fs = ContextCompat.getExternalFilesDirs(context, null);
         for (int i=0;i< fs.length;i++) {
+            if (fs[i] == null) continue; // unmounted volume (e.g. empty SD/USB slot)
             String element = fs[i].getParent();
             mMounts.add(element);
         }
